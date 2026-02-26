@@ -1,0 +1,11 @@
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\bin\Release\net8.0\NetworSpeedTest.deps.json
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\bin\Release\net8.0\NetworSpeedTest.dll
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\bin\Release\net8.0\NetworSpeedTest.pdb
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\NetworSpeedTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\NetworSpeedTest.AssemblyInfoInputs.cache
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\NetworSpeedTest.AssemblyInfo.cs
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\NetworSpeedTest.csproj.CoreCompileInputs.cache
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\NetworSpeedTest.dll
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\refint\NetworSpeedTest.dll
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\NetworSpeedTest.pdb
+D:\Development\NetworSpeedTestTool\NetworSpeedTest\obj\Release\net8.0\ref\NetworSpeedTest.dll
